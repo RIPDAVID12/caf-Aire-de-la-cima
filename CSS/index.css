@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    background-color: #F4EFE7;
+    color: #3A2E25;
+    font-family: 'Playfair Display', serif;
+}
+
+
+
+.navbar-cafe {
+    background-color: #4A2E1F;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.6rem;
+    letter-spacing: 0.5px;
+}
+
+
+
+.section-carousel {
+    padding: 3rem 0;
+}
+
+
+.carousel-inner {
+    background-color: #EADFCB;
+    padding: 1.2rem;
+    border-radius: 6px;
+}
+
+
+.carousel-img {
+    height: 240px;
+    max-width: 85%;
+    margin: 0 auto;
+    display: block;
+
+    object-fit: contain;
+
+    filter: sepia(10%) contrast(95%) brightness(95%);
+    
+    background-color: #F4EFE7;
+    border: 6px solid #F4EFE7;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(70%);
+}
+
+
+
+.section-historia {
+    background-color: #D9C5A3;
+    padding: 4rem 0;
+}
+
+.section-historia h2 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.historia-texto {
+    max-width: 700px;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+
+
+.card-cafe {
+    background-color: #F4EFE7;
+    border: 1px solid #8B6D5C;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.card-cafe:hover {
+    transform: translateY(-4px);
+}
+
+.card-title {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.card-text {
+    font-size: 0.95rem;
+}
+
+
+
+.footer-cafe {
+    background-color: #4A2E1F;
+    color: #F4EFE7;
+}
+
+.footer-cafe p,
+.footer-cafe small {
+    margin: 0;
+    letter-spacing: 0.5px;
+}
